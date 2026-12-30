@@ -13,7 +13,7 @@
 </p>
 
 <p align="right">
- <img width="50" src="https://github.com/a3xrfgb/a3xrfgb/blob/main/assets/butterfly.svg"
+ <img width="60" src="https://github.com/a3xrfgb/a3xrfgb/blob/main/assets/butterfly.svg"
 </p>
  
 
