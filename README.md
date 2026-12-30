@@ -8,7 +8,6 @@
 
 <p align="center">
 <a href= "https://x.com/a3xrfgb"><img width="30" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/X_icon.svg/960px-X_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"/></a>
-<a href= "https://huggingface.co/a3xrfgb"><img width="30"src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/hugging-face.png"/></a>
 </p>
 
 <p align="right">
