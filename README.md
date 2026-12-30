@@ -1,5 +1,5 @@
 <p align="center">
-<img width="100" src="https://github.com/a3xrfgb/a3xrfgb/blob/main/assets/theone.gif"/></a>
+<img width="500" src="https://github.com/a3xrfgb/a3xrfgb/blob/main/assets/theone.gif"/></a>
 </p>
 
 <p align="center">Passionate about Machine Learning and AI research, I build open-source tools for coding agents and AI models.
