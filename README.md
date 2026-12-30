@@ -1,5 +1,7 @@
-<a href="https://agx.ai"><img src="assets/hero.PNG" width="100%" alt="agx, St.Paul, MN"></a>
-
+<p align="center"> 
+ <img width="300" src="assets/hero.PNG" width="100%" alt="agx, St.Paul, MN"
+</p>
+           
 <p align="center">Passionate about Machine Learning and AI research, I build open-source tools for coding agents and AI models.
            
 <p align="center">
