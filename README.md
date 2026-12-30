@@ -16,12 +16,4 @@
  <img width="50" src="https://github.com/a3xrfgb/a3xrfgb/blob/main/assets/butterfly.svg"
 </p>
  
-```css
-#monkindey { 
-  position: Hángzhōu; 
-  height: 171cm; 
-  display: boy; 
-  background: Tinker Resolver 🔨; 
-  color: yellow 
-}
-```
+
