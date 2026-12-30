@@ -1,5 +1,5 @@
 <p align="center"> 
- <img width="300" src="assets/hero.PNG" width="100%" alt="agx, St.Paul, MN"
+ <img width="300" src="assets/hero.PNG"
 </p>
            
 <p align="center">Passionate about Machine Learning and AI research, I build open-source tools for coding agents and AI models.
