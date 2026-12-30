@@ -8,6 +8,10 @@
  <img width="300" src="https://github.com/a3xrfgb/a3xrfgb/blob/main/assets/head_transparent.gif"
 </p>
 
+<p align="right">
+ <img width="30" src="https://github.com/a3xrfgb/a3xrfgb/blob/main/assets/butterfly.svg"
+</p>           
+ 
 
 <p align="center">
 <a href= "https://dev.to/ari_hacks"><img src="https://img.icons8.com/windows/32/000000/dev.png"/></a>
