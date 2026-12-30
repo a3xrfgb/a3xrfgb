@@ -1,6 +1,5 @@
-## Hi there 👋
 
-I build open-source tools for coding agents and use them to make AI art, films and 3D games.
+Passionate about Machine Learning and AI research, I build open-source tools for coding agents and use them to make AI art, films and 3D games.
 <!--
 **a3xrfgb/a3xrfgb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
