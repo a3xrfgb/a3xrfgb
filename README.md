@@ -7,9 +7,9 @@
 
 
 <p align="center">
-<a href= "https://dev.to/ari_hacks"><img src="https://img.icons8.com/windows/32/000000/dev.png"/></a>
-<a href= "https://x.com/a3xrfgbs"><img src="https://img.icons8.com/material-outlined/32/000000/twitter.png"/></a>
-<a href= "https://ko-fi.com/a3xrfgb"><img src="https://img.icons8.com/pastel-glyph/32/000000/like--v1.png"/></a>
+<a href= "https://civitai.com/user/a3xrfgb"><img src="https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@latest/dark/civitai-color.png"/></a>
+<a href= "https://x.com/a3xrfgbs"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/X_icon.svg/960px-X_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"/></a>
+<a href= "https://huggingface.co/a3xrfgb"><img src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/png/hugging-face.png"/></a>
 </p>
 
 <p align="right">
